@@ -1,0 +1,5 @@
+Das System wird wie geplant eine verteilte Anwendungslogik aufweisen. 
+
+Die von den Nutzern erstellten Fragen und Antworten, werden über den Server in der Datenbank gespeichert und auch jederzeit von dort abgerufen. Der Server ist mit der Textanalyse API verbunden, welche die Antworttexte auf Keywords untersucht. Auf dem Server selbst wird ein Algorithmus zur Bewertung der beantworteten Fragen laufen, so dass auf Grund einer Bewertung anschließend die Statistiken über den Lernerfolg erstellt werden können. 
+Auf dem Client wird es Such- und Filterfunktionen geben, damit der User die für ihn passenden Tests findet. Mittels eines Algorithmus wird der Test dynamisch an den Nutzer angepasst. Beantwortet er die leichten Fragen alle richtig, so wird der Schwierigkeitsgrad erhöht. Beantwortet er schwierigere Fragen häufiger wieder falsch, so werden wieder leichtere Fragen gestellt. 
+Der Ablauf der Tests ist so gewählt worden, da in der Regel die leichteren Fragen den Grundbaustein für die schwierigeren Fragen darstellen. 
