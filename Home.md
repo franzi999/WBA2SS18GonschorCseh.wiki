@@ -1,1 +1,1 @@
-Welcome to the WBA2SS18GonschorCseh wiki!
+In diesem Wiki ist die Dokumentation zum WBA2 Projekt von Krisztian Cseh und Franziska Gonschor zu finden. 
