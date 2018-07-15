@@ -1,5 +1,7 @@
 Das System wird wie geplant eine verteilte Anwendungslogik aufweisen. 
 
-Die von den Nutzern erstellten Fragen und Antworten, werden über den Server in der Datenbank gespeichert und auch jederzeit von dort abgerufen. Der Server ist mit der Textanalyse API verbunden, welche die Antworttexte auf Keywords untersucht. Auf dem Server selbst wird ein Algorithmus zur Bewertung der beantworteten Fragen laufen, so dass auf Grund einer Bewertung anschließend die Statistiken über den Lernerfolg erstellt werden können. 
-Auf dem Client wird es Such- und Filterfunktionen geben, damit der User die für ihn passenden Tests findet. Mittels eines Algorithmus wird der Test dynamisch an den Nutzer angepasst. Beantwortet er die leichten Fragen alle richtig, so wird der Schwierigkeitsgrad erhöht. Beantwortet er schwierigere Fragen häufiger wieder falsch, so werden wieder leichtere Fragen gestellt. 
-Der Ablauf der Tests ist so gewählt worden, da in der Regel die leichteren Fragen den Grundbaustein für die schwierigeren Fragen darstellen. 
+![Anwendungslogik](https://github.com/franzi999/Bilder/blob/master/Images/Untitled%20Diagram%20(1).jpg)
+
+Wie in der Abbildung dargestellt, wird das System eine verteilte Anwendungslogik aufweisen. Die Datenbank wird mit dem Dienstgeber kommunizieren. Dort werden Quizfragen, wie deren Antworten und weitere Parameter (Level, Thema etc. ) abgespeichert.     
+Der Dienstnutzer ist für die gesamte Ausführung des Quiz verantwortlich. So werden dort neue Fragen aufgerufen und beantwortete Fragen ausgewertet.     
+Da das Quiz nicht nur Multiple-Choice Fragen sondern auch Textfragen beinhaltet, werden für deren Auswertung zwei APIs herangezogen, welche mit dem Dienstgeber kommunizieren. Sie extrahieren zum einen Keywords aus den Antworten, und zum anderen bewerten sie semantische Zusammenhänge der vorgegebenen Antwort und der Eingegebenen. 
