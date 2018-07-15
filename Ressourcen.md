@@ -6,8 +6,19 @@ User:
 * password: String       
 
 Question:
-* question: String
-* answer: String
-* id: int
+* frage: String
+* antwort: String
 * thema: String
-
+* level: String
+* author: String     
+      
+MCQuestion:
+* frage: String
+* antwortA: String
+* antwortB: String
+* antwortC: String
+* antwortD: String
+* thema: String
+* level: String
+* author: String    
+     
