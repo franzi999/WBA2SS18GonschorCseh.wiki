@@ -1,1 +1,0 @@
-![Server Client Modell](https://github.com/franzi999/Bilder/blob/master/Images/ServerClient.jpg)
