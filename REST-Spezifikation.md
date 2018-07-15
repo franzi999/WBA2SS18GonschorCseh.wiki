@@ -1,5 +1,5 @@
 |  Ressource | Pfad |  Methode | Semantik  | Content-Type Request  |  Content-Type Response |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |User| /user | POST   |  Legt User in der Datenbank an | application/json  | application/json  |
 |User| /login | POST   |  Login Daten werden übermittelt | application/json  | application/json  |
 |Question/MCQuestion| /quiz/getQuestions + token| GET  |  Ruft alle Fragen des Quiz auf | application/json  |  application/json |
